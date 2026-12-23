@@ -1,4 +1,4 @@
-# certificate.ggosss.org
+# certificates.ggosss.org
 
 Public verification page for certificates issued by the OPERA Capacity Development Activities
 (ICMPA UNESCO Chair, CIPMA; Gulf of Guinea Ocean Sciences Summer School, GGOSSS).
