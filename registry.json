@@ -11,5 +11,57 @@
     "issued": "21 December 2026",
     "issuer": "OPERA Capacity Development Activities: ICMPA UNESCO Chair (CIPMA), Gulf of Guinea Ocean Sciences Summer School (GGOSSS)",
     "status": "valid"
+  },
+  {
+    "code": "AIA1-INS-002-3ZJV3",
+    "number": "AIA1-INS-002",
+    "holder": "Fernand ASSENE",
+    "certificate": "Certificate of Appreciation",
+    "role": "Instructor",
+    "activity": "Basics of Ocean Forecasting and Using Copernicus Marine Data",
+    "event": "Hands-on workshop (English cohort), OPERA Advanced Interactive Activities Set 1",
+    "dates": "27 to 29 October 2026",
+    "issued": "23 December 2026",
+    "issuer": "OPERA Capacity Development Activities: ICMPA UNESCO Chair (CIPMA), Gulf of Guinea Ocean Sciences Summer School (GGOSSS)",
+    "status": "valid"
+  },
+  {
+    "code": "AIA1-INS-003-XK4JL",
+    "number": "AIA1-INS-003",
+    "holder": "Ebenezer NYADJRO",
+    "certificate": "Certificate of Appreciation",
+    "role": "Instructor",
+    "activity": "Basics of Ocean Forecasting and Using Copernicus Marine Data",
+    "event": "Hands-on workshop (English cohort), OPERA Advanced Interactive Activities Set 1",
+    "dates": "27 to 29 October 2026",
+    "issued": "23 December 2026",
+    "issuer": "OPERA Capacity Development Activities: ICMPA UNESCO Chair (CIPMA), Gulf of Guinea Ocean Sciences Summer School (GGOSSS)",
+    "status": "valid"
+  },
+  {
+    "code": "AIA1-INS-004-MXQKB",
+    "number": "AIA1-INS-004",
+    "holder": "Habib Micaël AGUEDJOU",
+    "certificate": "Certificate of Appreciation",
+    "role": "Instructor",
+    "activity": "Basics of Ocean Forecasting and Using Copernicus Marine Data",
+    "event": "Hands-on workshop (French cohort), OPERA Advanced Interactive Activities Set 1",
+    "dates": "3 to 5 November 2026",
+    "issued": "23 December 2026",
+    "issuer": "OPERA Capacity Development Activities: ICMPA UNESCO Chair (CIPMA), Gulf of Guinea Ocean Sciences Summer School (GGOSSS)",
+    "status": "valid"
+  },
+  {
+    "code": "AIA1-INS-005-4SD6V",
+    "number": "AIA1-INS-005",
+    "holder": "Nathanaël DOSSA",
+    "certificate": "Certificate of Appreciation",
+    "role": "Instructor",
+    "activity": "Basics of Ocean Forecasting and Using Copernicus Marine Data",
+    "event": "Hands-on workshop (French cohort), OPERA Advanced Interactive Activities Set 1",
+    "dates": "3 to 5 November 2026",
+    "issued": "23 December 2026",
+    "issuer": "OPERA Capacity Development Activities: ICMPA UNESCO Chair (CIPMA), Gulf of Guinea Ocean Sciences Summer School (GGOSSS)",
+    "status": "valid"
   }
 ]
